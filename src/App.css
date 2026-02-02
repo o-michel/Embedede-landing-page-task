@@ -16,3 +16,50 @@
     width: 110%;
   }
 }
+
+/* FLEX LAYOUT FOR NAV */
+.nav-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* BRAND BLUE */
+.brand-blue {
+  color: #2563eb !important; /* blue */
+  font-weight: bold;
+}
+
+/* CENTER NAV */
+.navbar-center-links {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* NAV DIVIDERS */
+.nav-divider > li {
+  position: relative;
+}
+
+.nav-divider > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: -8px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 18px;
+  width: 1px;
+  background: #ccc;
+}
+
+/* SPACE BETWEEN ITEMS */
+.nav-divider > li > a {
+  padding: 15px 20px;
+}
+
+/* RIGHT LOGO */
+.nav-right-logo img {
+  height: 35px;
+  width: auto;
+}
