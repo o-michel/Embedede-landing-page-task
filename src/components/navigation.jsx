@@ -4,7 +4,7 @@ import React from "react";
 export const Navigation = (props) => {
   return (
     <nav id="menu" className="navbar navbar-default navbar-fixed-top">
-      <div className="container nav-flex">
+      <div className="container nav-flex!">
         {/* LEFT — Brand */}
         <div className="navbar-header">
           <a className="navbar-brand page-scroll brand-blue" href="#page-top">
